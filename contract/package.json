@@ -1,0 +1,62 @@
+{
+  "name": "coin_coliseum",
+  "version": "1.0.0",
+  "description": "A fully on-chain Solana game where players battle their favorite meme coins in epic best-of-3 duels with real stakes!",
+  "main": "index.js",
+  "scripts": {
+    "start": "react-app-rewired start",
+    "build": "react-app-rewired build",
+    "test": "react-app-rewired test",
+    "eject": "react-scripts eject"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@project-serum/anchor": "^0.26.0",
+    "@solana/wallet-adapter-base": "^0.9.27",
+    "@solana/wallet-adapter-react": "^0.15.39",
+    "@solana/wallet-adapter-react-ui": "^0.9.39",
+    "@solana/wallet-adapter-wallets": "^0.19.37",
+    "@solana/web3.js": "^1.98.4",
+    "@tailwindcss/postcss": "^4.1.13",
+    "assert": "^2.1.0",
+    "autoprefixer": "^10.4.21",
+    "buffer": "^6.0.3",
+    "crypto-browserify": "^3.12.1",
+    "framer-motion": "^12.23.12",
+    "lottie-react": "^2.4.1",
+    "postcss": "^8.5.6",
+    "process": "^0.11.10",
+    "react": "^19.1.1",
+    "react-app-rewired": "^2.2.1",
+    "react-dom": "^19.1.1",
+    "react-jazzicon": "^1.0.4",
+    "react-router-dom": "^7.8.2",
+    "react-scripts": "^5.0.1",
+    "stream-browserify": "^3.0.0"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.8.0",
+    "@testing-library/react": "^16.3.0",
+    "@types/jest": "^30.0.0",
+    "@types/react": "^19.1.12",
+    "@types/react-dom": "^19.1.9",
+    "@types/testing-library__react": "^10.0.1",
+    "jest": "^27.5.1",
+    "typescript": "^4.9.5",
+    "webpack-cli": "^6.0.1"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
